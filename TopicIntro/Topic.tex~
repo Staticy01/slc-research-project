@@ -1,0 +1,41 @@
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{tikz}
+\usepackage{amsfonts, amsmath, amssymb}
+%\usepackage[utf8]{inputenc}
+
+\usepackage{natbib}
+
+\usepackage{booktabs}
+\usepackage{setspace}
+
+
+\title{Topic: Pricing Space Launch Complexes}
+\author{Jonathan Lewis}
+\date{May 26, 2025}
+
+\doublespacing
+
+\begin{document}
+
+
+
+%\vskip 2pt
+\centerline{\bf Topic: Pricing Space Launch Complexes}
+
+\centerline{\bf Jonathan Lewis}
+
+\centerline{\bf May 26, 2025}
+\vskip 32pt
+
+
+\indent Cape Canaveral contains various Space Launch Complexes (SLCs), some of which are being allocated to commercial launch providers \citep{Raub2023}. In addition, steps are being taken to develop the capability to deliver cargo in a rocket anywhere in the world, see \cite{afrl2021}. To fund these efforts, revenue streams must be established. A unique source of revenue to the space industry would be the launch pads themselves. An increasing demand exists for using the very limited number of launchpads. Some firms, such as SpaceX, have the capability to enter the market, creating their own SLCs and creating competition, so how does one set up a revenue stream in an unknown market without potential customers becoming entrants? 
+
+
+\indent Initially, before other firms' entry, the SLC owner holds a monopoly over the launch pad, which is capable of serving multiple firms. The intended use for the launch pads is different for each firm: one firm wants to launch multiple sattelites very quickly, while another is seeking to send tourists on a thrilling ride. This heterogeneity in uses for a single launch pad suggests that price differentiation can be applied, which can serve to maximize revenue and to establish a launch order. The two main pricing strategies for a supply-constrained, monopolistic firm are auctions and priority pricing, where higher paying customers get to use the launchpad first~\citep{HarrisRaviv}. But which strategy can address the threat of potential entrants? The approach to tackle this problem is through simulating a pricing mechanism, say an auction, and creating agents who will act as bidders. Through reinforcement learning, these bidders can find best responses that can attain an equilibrium. Therefore, the topic of this research shall answer the following question: which pricing mechanism generates the most expected revenue while deterring the potential entrant?
+
+\bibliographystyle{chicago}
+\bibliography{TopicReferences}
+
+
+\end{document}

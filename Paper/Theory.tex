@@ -1,0 +1,49 @@
+\section{Theoretical Problem}
+
+  The problem of the SLC owner is that of a durable goods monopolist. When a pad is used, it is not consumed and can be used multiple times across periods, barring any depreciation or maintenence costs. In this case, the good is also supply constrained. Where potential demand in a period exceeds capacity. Within this framework, there is a problem to address.
+
+\subsection{Coase Conjecture}
+  Say you have a durable good, where buyers cannot turn around and resell the good. Essentially, you are the only one who can sell---you are not cannabalized by old inventory. Consumers in this problem have different valuations, and they are unkown to the seller.
+  
+  Issue in this case: say you try to start with a high price in the first period to capture the higher-paying bidders, then lower the price gradually in subsequent periods. Coase argues that buyers will wait for lower prices. hold an auction in each period, and sell to the highest bidder patient buyers can wait multiple periods for price to drop.
+
+  Does this apply to our problem? According to \cite{Bulow1982}, this is not the case. For starters, the product being sold is land, which is finite. Thus, the producer has a fixed amount that he can actually produce: only so much land exists to produce SLCs. Furthermore, the geographic location of Cape Canaveral is specialized to a particular launch: its location on the east coast and relative nearness to the equator compared to other places in North America make it the best location for equatorial launches.
+
+  Note too, that according to \cite{NASA2002}, a possible competing SLC in California would be offering a different product: polar-orbit launches. The SLC in Cape Canaveral specializes in and is the place to launch rockets along the equator, and the Space Force Base in California is for polar launches.
+
+  In the case where the SLC seller is retaining ownership and renting, he essentially has the same powers as the non-durable goods monopolist. The SLC seller internalizes the depreciation of the asset.
+
+
+\subsection{An Opportunity Cost Perspective}
+
+Suppose one seeks to sell one of these SLCs to a firm. One does not necessarily know how demand for a SLC will change, but assume that it will grow into the future. At present, only SpaceX and a few other firms have the infrastructure to launch frequently enough, but as more players enter the space, enough rockets will be launched, so demand will surely exceed capacity. The issue with selling a SLC to a firm is that if we expect the industry to grow---more firms want to launch rockets---then at some point there are no more SLCs to sell off. Also, unless a firm has a fast enough turn-around time, the SLC itself will be underutilized; the amount of launches one firm completes can be assumed to be below the capacity of the SLC.
+
+Instead, let the owner of the SLC---NASA, for example---invest into a clean pad design, which would allow multiple firms to be able to launch from the same pad. This turns the SLC into a monopoly service, providing access for firms to launch their rockets, rather than a durable good monopoly. By doing so, the cost of entry for firms that would like to launch rockets lowers drastically. Now, more firms are able to launch from a SLC, but there is a problem. SLCs may have more than one launch pad, but each pad can only handle one firm at a time, and the amount of time that a firm takes from the time that they set up at the SLC to the time they launch for the next person likely varies by firm. Firms will also have a waiting cost, so one firm taking up time at the pad affects the ability of the other to launch and gain revenue. Therefore, whenever a firm is at the pad, there is an implicit cost: the opportunity for another firm to have launched already. Therefore, a firm with a high revenue project and with low patience will be willing to pay extra to use the launch pad first.
+
+The challenge of the SLC owner is to develop a pricing mechanism that allows it to sort among user types---those who are willing to pay extra to launch now and those who are willing to wait before they can launch. The monopolistic seller faces a queue-based allocation problem of a durable good. It is constrained by supply, and according to \cite{HarrRav1981}, the two main pricing mechanisms used by supply-constrained monopolists are auctions, like the ones used to sell expensive paintings, and priority pricing mechanisms, which are used in many types of energy markets.
+
+
+\subsection{Reinforcement Learning}
+
+One of the challenges of this type of problem is the tractability in finding a solution: it is one thing to say, ``let us create an auction pricing model,'' but without any real data, this is merely a suggestion based on literature. One can paint a better picture of what different pricing models would look like by modeling behavior and examining the differences. We could represent this with mathematical equations and solve them, but this endeavor could lead very quickly into difficulties finding solutions.
+
+In the realm of artificial intelligence and machine learning, one approach to a problem like modeling behavior is through \textit{reinforcement learning}, where an agent interacts with a modeled environment and learns through the reward signals it receives. Put another way, if we can model a pricing mechanism as a game and assume certain costs and objectives, we can create a reinforcement learning environment where agents discover optimal strategies through trial-and-error. In the next section, a description of these environments will be provided, and a description of the reinforcement learning algorithm will be presented in Appendix A.
+
+I chose to simulate each pricing mechanism through reinforcement learning to allow for complex models and scenarios where the solution cannot necessarily be found quickly with changes to the environment. Reinforcement learning allows for brute-forcing an environment, which converges to an optimal strategy, or an optimal ``policy'' in the language of reinforcement learning.
+
+To show how reinforcement learning can be used to estimate an optimal strategy, let's use an example that is known. In the case of a first-price sealed-bid auction, where bidders simultaneously write down their valuation, the optimal bidding strategy is to lie about your true valuation based on the number of other bidders. More specifically, the equilibrium bidding strategy under a first-price sealed-bid auction is as follows according to \cite{Vick1961}:
+
+\[b_i = v_i\frac{N-1}{N}\]
+
+\noindent Therefore, if reinforcement learning agents can find a strategy close to this one, we can then apply those agents to other, more complex environments.
+
+\begin{figure}  
+  \includegraphics[scale=0.6]{../Figures/Bid-by-value.pdf}
+  \caption{The resulting average bid of the trained agents by valuation. The dotted blue line represents what bids would look like if agents told the truth---that is, if they bid their personal valuation on the good. The reinforcment agents were more willing to lie than what is assumed in the mathematical solution. }
+  \label{fig:BasicAuction}
+\end{figure}
+
+
+To demonstrate, I ran a basic auction simulation using reinforcement learning. Using a simple auction with five bidders, and their valuations being in the range $[0,1]$, the resulting  figure \ref{fig:BasicAuction} shows that agents were reasonably close to finding the mathematical strategy\footnote{Figure \ref{fig:BasicAuction} and other figures in this report show post-training behavior. This is simply running the simulation with saved policy weights. Any training visualizations will be labeled.}. Why is it not exact? For lower-valuation individuals, the chance of winning is very low. If they bid the optimal amount, they likely do not get any different feedback than bidding more aggressively.
+
+

@@ -1,0 +1,107 @@
+\documentclass{beamer}
+\usetheme{Madrid}
+\title{Pricing Space Launch Complexes}
+\author{Jonathan Lewis}
+\date{May 26, 2025}
+
+\begin{document}
+
+\frame{\titlepage}
+
+\begin{frame}{Introduction and Motivation}
+\begin{itemize}
+    \item Pricing launchpads is difficult due to multiple potential uses.
+    \item Static allocation is inefficient: firms may launch infrequently.
+    \item Pricing enables efficient, dynamic sharing of launchpads.
+    \item Challenge: how to assign value to a multi-use asset in a nascent industry.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Theoretical Framework}
+\begin{itemize}
+    \item Each SLC behaves as a supply-constrained monopoly.
+    \item Two key pricing mechanisms:
+    \begin{itemize}
+        \item \textbf{Auctions}: highest bid wins access.
+        \item \textbf{Priority Pricing}: higher payers get priority.
+    \end{itemize}
+    \item Priority pricing example: mailing services (Harris and Raviv, 1981).
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Customer Considerations}
+\begin{itemize}
+    \item \textbf{Time to Launch ($\lambda$)}: Opportunity cost from pad usage time.
+    \item \textbf{Urgency ($\gamma$)}: Time-sensitive missions have high discounting.
+    \item \textbf{Launch Frequency}: Frequent users may trigger new SLC development.
+    \item \textbf{Entry}: If wait or prices are too high, customers may enter the market.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Seller Considerations}
+\begin{itemize}
+    \item \textbf{Objective}: Maximize revenue under monopoly or competition.
+    \item \textbf{Price Setting}: Can choose reserve prices or priority tier prices.
+    \item \textbf{Market Dynamics}: Loss of monopoly status if customers build SLCs.
+    \item \textbf{First-Best}: Optimal job scheduling = shortest tasks first.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Data and Simulation}
+\begin{itemize}
+    \item No real-world dataset: simulate environment.
+    \item Track agent interactions, state variables, and rewards.
+    \item Export data to CSV for analysis and visualization.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Reinforcement Learning Setup}
+\begin{itemize}
+    \item Environment defined by state variables:
+    \begin{itemize}
+        \item Launchpad usage
+        \item Number of firms
+        \item Competitor status
+    \end{itemize}
+    \item Agents: Seller + Buyers
+    \begin{itemize}
+        \item Buyers decide urgency/tier/bid
+        \item Seller sets prices
+    \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Challenges: Multi-Agent RL}
+\begin{itemize}
+    \item Multi-Agent Reinforcement Learning (MARL) introduces:
+    \begin{itemize}
+        \item Non-stationarity
+        \item Convergence difficulty
+    \end{itemize}
+    \item Workarounds:
+    \begin{itemize}
+        \item Smaller state/action space
+        \item Stabilization methods
+    \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Methods}
+\begin{itemize}
+    \item \textbf{Q-learning}: Tabular, simple, explodes in large spaces.
+    \item \textbf{Deep Q-Learning}: Neural network Q-function approximation.
+    \item \textbf{PPO}: Policy-based, stable learning, works with continuous prices.
+    \item \textbf{MARL Frameworks}: Explore algorithms from Albrecht et al. (2024).
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Results to Report}
+\begin{itemize}
+    \item Revenue under each pricing strategy.
+    \item Emergent equilibrium strategies.
+    \item Policy interpretation from trained agents.
+\end{itemize}
+\end{frame}
+
+
+\end{document}

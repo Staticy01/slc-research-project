@@ -1,0 +1,151 @@
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{tikz}
+\usepackage{amsfonts, amsmath, amssymb}
+%\usepackage[utf8]{inputenc}
+
+\usepackage{natbib}
+
+\usepackage{booktabs}
+\usepackage{setspace}
+
+
+\title{Outline: Pricing Space Launch Complexes}
+\author{Jonathan Lewis}
+\date{May 26, 2025}
+
+\doublespacing
+
+\begin{document}
+
+\maketitle
+
+
+\section{Introduction and Motivation}
+
+Because space as an industry is developing, there is an increasing need for developing a system to commercialize it. An interesting source of revenue is renting out the site launch complexes, or SLCs---pronounced as ``slicks''. The intended use of each launch pad is very different for each firm. A single pad can be used to launch sattelites, send astronauts to the ISS, or deliver goods around the world via self-landing rockets. Therefore, it is difficult to place a single value on the SLC itself. So if a firm would like to launch a rocket from an SLC, how do you determine the right price? 
+
+\indent If firms are simply allocated SLCs, including the launch pad, the output of those SLCs are now limited by the launch capabilities of the single firm. If multiple firms can launch from a single SLC, however, launch output is no longer constrained by a single firm.
+
+\indent Once there are multiple firms using a single SLC, one must develop a strategy for determining who gets to use the launch pad ata given time. The solution is to develop a pricing strategy that allows an SLC owner some control over who gets to launch and when.
+
+
+
+\section{Theory}
+Each SLC can be considered monopolistic. The pads are designed for specific rockets, so besides building a myriad of pads---an incredibly expensive endeavor, there is no way to avoid the supply constraint.
+
+As a supply-constrained monopoly, agreed-upon pricing mechanisms include auctions, where there are $N$ bidders and the highest bid wins, and priority pricing, where resources are allocated by who pays the most. One example of priority pricing are mailing services, which first take care of priority or first-class mail first, then delivers the rest \citep{HarrRav1981}.
+
+Firms may be trying to maximize the production of space launches, with their plans consisting of multiple launches in a single period. A firm could also be trying to prove a new technology, and each launch requires careful procedures and planning. These firms may have only one high-value launch planned in a period. Each of these firms value the SLC differenlty.
+
+The operation of an SLC for multiple firms can be viewed as a queuing problem, where firms have to wait to use the asset, and valuations are heterogeneous. Using reinforcement learning, an agent seller can set prices that seek to maximize revenue, and its strategy should lead to an ordering of firms by type.
+
+According to \textit{The Regulation of Queue Size by Levying Tolls} by \cite{naor1969}, a customer's net gain when they observe $n$ other customers in queue, is
+
+\[ G_n = \mathcal{R} - (n+1)C \frac{1}{\mu} \]
+
+where $\mathcal{R}$ is a reward, $C$ is a waiting cost, and $\mu$ is the expected service time per customer. In our case, the reward can be seen as revenue, each firm faces a waiting cost, $\delta$---determined by the time sensitivity of their mission, and their payoff or reward can be modeled as follows:
+
+
+\[\mathcal{R} - \delta\sum^{n}_{i=1}\lambda_i - p\lambda\]
+
+where $n$ is the number of other buyers ahead in the queue, $p$ is the rental rate, and $\lambda$ is the time the firm needs to launch.
+
+\subsection{Customers}
+
+\textbf{Question}: What are the customer features that we should be concerned with?
+\begin{itemize}
+\item \textbf{Time to launch}: If a firm needs a lot of time at the pad, there is an oppportunity cost asssociated with this, since other firms that launch faster could be using it. Additionally, if a ``rental'' rate is charged, fast-launching firms can pay higher rates, with the benefit of being first in line. Therefore, each firm has an expected waiting time, $\lambda$.
+\item \textbf{Urgency}: Some customers have smaller time windows as a result of astral bodies or space stations being in the most optimal spot to launch to. A smaller launch window can be a result of cargo needing to be delivered via rocket very quickly. Each firm, therfore, will have a varying discount rate, $\delta$.
+  
+  \item \textbf{New SLC Cost Structure}: A cost structure is not as important to the normal states of the game, but if costs of waiting to launch are too high, or if the discount rate is too large, it may be beneficial for the customer to split off and create their own SLC. At this point, there is no longer a monopoly. This will change the state of the environment, and should be punishing to the seller.
+\end{itemize}
+
+\subsection{Seller}
+
+For simplicity, the seller faces a fixed marginal cost per launch
+
+The firm is more simple in the auction environment. For starters, a reserve value is optional, but can be used to leverage learning.
+
+In the case of priority pricing, however, the main reward for a firm is profit. It will be able to pick two different prices that represent priority slots. For simplicity's sake, the order of launches within each priority slot will be a FIFO (first-in, first-out).
+
+
+\textbf{Question}: What are the factors of the seller that interest us?
+\begin{itemize}
+\item \textbf{First-best Strategy}: Imagine that the seller owns the entire operation---the SLC, the rockets, and the missions. In this case, a classic job-scheduling strategy would be to follow the shortest-path: do the quickest projects first. 
+\item \textbf{Position in the Market}: At a given point in time, the SLC seller is either a complete monopoly or in monopolistic competition.
+
+\end{itemize}
+
+
+
+
+\section{Data}
+Unfortunately, no external dataset will be used in creating analysis. Instead, a simulated environment will be created, made up of state variables, and an agent will be interacting with the environment in order to maximize a reward. This is called \textit{reinforcement learning}. In order to have any analysis or visualizations, agent choices and rewards can be tracked. I plan to place important results in a CSV dataset. Specifically, agent-specific varables, such as expected launch time and their valuation, as well as rewards such as revenue for a given price. The following sections shall describe the environments that the reinforcement learning agents will face.
+\section{Reiforcement Learning}
+\subsection{Environment}
+Key to any reinforcement learning problem is how the environment is designed. This is the world that agents live in and is made up of states. The environment will consist of set pricing rules and states of the environment. Each state of the environment can occur naturally or as a result of an agent's actions. For the launch pad example, the state could consist of whether the launch pad is currently in use, how many firms currently demand the pad, and a specification on whether there is a competitor. Since time is also a factor in any economic analysis, any revenue is subject to a discounting factor.
+
+For the buyer, the state space will consist of the waiting cost, $\delta$, the expected time to launch, and the number of planned launches remaining. They will also be able to observe the number of firms in each priority queue, as well as how many other firms are bidding in the auction example.
+
+For the seller in the priority pricing environment, their state space will consist of the number of buyers in each queue. From there, they can adjust prices as needed.
+
+\subsection{Agents}
+The agents that will be used consist of a ``seller'' and ``buyers''. In both the priority pricing and the auction environment, buyers are free to drop out or buy into the service. In the priority pricing scenario, a seller will be able to choose prices for two tiers. The first-priority tier buyers get first access to the launch pad, and the second tier buyers have to wait. In the auction example, buyers will select their bid that is at least the reserve price set by the seller.
+
+One important piece of the agent is the \textit{policy}. The most simple definition of a policy is the probability distribution of actions within a given state. In the case of an $\epsilon$-greedy algorithm, the policy is to always choose randomly with probability $\epsilon$, and the rest of the time to choose the action with the highest value at the time.
+
+\subsection{Multi-Agent Reinforcement Learning (MARL)}
+
+With a paradigm consisting of multiple firms seeking to buy, and a seller seeking to set optimal prices, this project consists of a multi-agent reinforcement learning problem (MARL). One of the issues regarding this is that of equilibrium. Firstly, with each experiment, multiple equilibriums may be found, and trying to get the agents to settle on one or the other may prove difficult. Additionaly, handling multiple agents greatly increases the dimensions and computational complexity. Fortunately, a pricing environment, which provides frequent feedback, and a relatively small state space that can be viewed as an extensive form game, experimentation and developed algorithms under MARL should be able to get around these issues.
+
+Considerable effort shall be used to research and experiment with different algorithms, especially using MARL methods using \cite{marl-book}
+
+\section{Empirical Specification}
+
+The procedure is to create an environment as specified in the above section, and this environment can be adjusted to fit any changes to underlying assumptions. Experiments will be run where agents attempt to find optimal policies. The sequence of maximum-probability actions will be used to represent the behavior that was learned.
+
+\subsection{Value Functions}
+
+
+In reinforcement learning, a \textit{value function} estimates how good it is for an agent to be in a given state---or to perform a certain action in a given state---with the goal of maximizing cumulative future rewards. Formally, the state-value function $V^\pi(s)$ under a policy $\pi$ is defined as the expected return when starting in state $s$ and following policy $\pi$ in the next step. The following function is used to estimate the value a given state:
+\[
+V^\pi(s) = \mathbb{E}_\pi \left[ \sum_{t=0}^{\infty} \gamma^t R_{t+1} \mid S_0 = s \right],
+\]
+\indent where $\gamma \in [0,1]$ is the discount factor, and $R_{t+1}$ is the reward received at time $t+1$. Similarly, the action-value function $Q^\pi(s,a)$ gives the expected return starting from state $s$, taking action $a$, and thereafter following policy $\pi$:
+\[
+Q^\pi(s, a) = \mathbb{E}_\pi \left[ \sum_{t=0}^{\infty} \gamma^t R_{t+1} \mid S_0 = s, A_0 = a \right].
+\]
+
+\indent These functions are central to evaluating and improving policies in reinforcement learning.
+
+\subsection{Q-learning}
+Q-learning will be used to initialize and test certain scenarios. Unfortunately, the state and action space is very large, and this type of learning can blow up very quickly. Other methods must be applied.
+
+\subsection{Deep Q-Learning}
+
+In cases where the state-space is large, the state space suffers the curse of dimensionality. multiple reinforcement learning algorithms are employed to approximate the value functions.
+
+\indent One such algorithm is deep-Q learning. This algorithm takes the state-space and approximates the action-value function, $Q(s,a)$, for each action through deep neural networks. 
+
+\subsection{PPO}
+
+PPO stands for Proximal Policy Optimization. It uses a policy gradient, meaning that it adjusts its policy little by little until it reaches a maximum with its reward. This is a good approach for setting prices, or exploring which bids are optimal. It also supports continuous action spaces, such as price setting decisions.
+
+
+
+\section{Results}
+
+The results section will evaluate two things:
+\begin{itemize}
+\item[1.] The expected revenue that each pricing strategy finds
+\item[2.] The equilibrium strategies (if any) of RL agents
+  \item[3.] A summary of how changes in the state affect the value function. For example, how does more firms in queue affect expected profit?
+\end{itemize}
+
+
+\bibliographystyle{chicago}
+\bibliography{OutlineRef}
+
+
+\end{document}

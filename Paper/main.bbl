@@ -1,0 +1,60 @@
+\begin{thebibliography}{}
+
+\bibitem[\protect\citeauthoryear{Bulow}{Bulow}{1982}]{Bulow1982}
+Bulow, J.~I. (1982).
+\newblock Durable-goods monopolists.
+\newblock {\em Journal of Political Economy\/}~{\em 90\/}(2), 314--332.
+
+\bibitem[\protect\citeauthoryear{Deiss}{Deiss}{2023}]{Deiss2023}
+Deiss, H. (2023).
+\newblock Launch complex 39b.
+\newblock \url{https://www.nasa.gov/reference/launch-complex-39b/}.
+\newblock Accessed: 2025-07-13.
+
+\bibitem[\protect\citeauthoryear{Dhinakaran}{Dhinakaran}{2023}]{Dhina2023}
+Dhinakaran, A. (2023, February).
+\newblock Understanding {KL} divergence.
+\newblock {\em Towards Data Science\/}.
+
+\bibitem[\protect\citeauthoryear{Hardin}{Hardin}{1968}]{Hard1968}
+Hardin, G. (1968).
+\newblock The tragedy of the commons.
+\newblock {\em Science\/}~{\em 162\/}(3859), 1243--1248.
+
+\bibitem[\protect\citeauthoryear{Harris and Raviv}{Harris and
+  Raviv}{1981}]{HarrRav1981}
+Harris, M. and A.~Raviv (1981).
+\newblock A theory of monopoly pricing schemes with demand uncertainty.
+\newblock {\em The American Economic Review\/}.
+
+\bibitem[\protect\citeauthoryear{Naor}{Naor}{1969}]{naor1969}
+Naor, P. (1969).
+\newblock The regulation of queue size by levying tolls.
+\newblock {\em Econometrica\/}~{\em 37\/}(1), 15--24.
+
+\bibitem[\protect\citeauthoryear{{NASA}}{{NASA}}{2021}]{NASA2002}
+{NASA} (2021).
+\newblock Space shuttle reference: Sts launch.
+\newblock
+  \url{https://web.archive.org/web/20210203155140/https://spaceflight.nasa.gov/shuttle/reference/shutref/sts/launch.html}.
+\newblock Archived February 3, 2021. Original site by NASA. Curator: Kim
+  Dismukes; Responsible NASA Official: John Ira Petty. Accessed: 2025-07-14.
+
+\bibitem[\protect\citeauthoryear{Raub}{Raub}{2023}]{Raub2023}
+Raub, D. (2023).
+\newblock Eastern range launch pad allocations drive innovation and
+  development.
+\newblock Accessed 5/25/2025.
+
+\bibitem[\protect\citeauthoryear{Schulman, Wolski, Dhariwal, Radford, and
+  Klimov}{Schulman et~al.}{2017}]{schul2017}
+Schulman, J., F.~Wolski, P.~Dhariwal, A.~Radford, and O.~Klimov (2017).
+\newblock Proximal policy optimization algorithms.
+\newblock {\em arXiv preprint arXiv:1707.06347\/}.
+
+\bibitem[\protect\citeauthoryear{Vickrey}{Vickrey}{1961}]{Vick1961}
+Vickrey, W. (1961, March).
+\newblock Counterspeculation, auctions, and competitive sealed tenders.
+\newblock {\em The Journal of Finance\/}~{\em 16\/}(1), 8--37.
+
+\end{thebibliography}

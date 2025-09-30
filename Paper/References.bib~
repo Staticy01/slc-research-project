@@ -1,0 +1,146 @@
+@online{afrl2021,
+  author       = {{Secretary of the Air Force Public Affairs}},
+  title        = {Department of the Air Force announces fourth Vanguard program},
+  year         = {2021},
+  month        = {June},
+  day          = {4},
+  url          = {https://afresearchlab.com/news/department-of-the-air-force-announces-fourth-vanguard-program/},
+  note         = {Accessed: 2025-05-25},
+  organization = {Air Force Research Laboratory}
+}
+
+@article{Bulow1982,
+ ISSN = {00223808, 1537534X},
+ URL = {http://www.jstor.org/stable/1830295},
+ author = {Jeremy I. Bulow},
+ journal = {Journal of Political Economy},
+ number = {2},
+ pages = {314--332},
+ publisher = {University of Chicago Press},
+ title = {Durable-Goods Monopolists},
+ urldate = {2025-07-11},
+ volume = {90},
+ year = {1982}
+}
+
+@article{ Dhina2023,
+author = {Aparna Dhinakaran},
+title = {Understanding {KL} Divergence},
+year = {2023},
+url = {https://towardsdatascience.com/understanding-kl-divergence-f3ddc8dff254/},
+month = feb,
+journal = {Towards Data Science},
+}
+
+@article{Hard1968,
+author = {Garret Hardin},
+title = {The Tragedy of the Commons},
+journal = {Science},
+year = {1968},
+volume = {162},
+number = {3859},
+pages = {1243-1248},
+doi = {10.1126/science.162.3859.1243},
+URL = {https://www.science.org/doi/abs/10.1126/science.162.3859.1243}
+}
+
+@article{HarrRav1981,
+  author    = {Milton Harris and Artur Raviv},
+  title     = {A Theory of Monopoly Pricing Schemes with Demand Uncertainty},
+journal = {The American Economic Review},
+  year      = {1981},
+  publisher = {American Economic Association}
+}
+
+@book{ marl-book,
+  author = {Stefano V. Albrecht and Filippos Christianos and Lukas Sch\"afer},
+  title = {Multi-Agent Reinforcement Learning: Foundations and Modern Approaches},
+  publisher = {MIT Press},
+  year = {2024},
+  url = {https://www.marl-book.com}
+}
+
+@misc{Deiss2023,
+  author       = {Heather Deiss},
+  title        = {Launch Complex 39B},
+  year         = {2023},
+  howpublished = {\url{https://www.nasa.gov/reference/launch-complex-39b/}},
+  note         = {Accessed: 2025-07-13}
+}
+
+@misc{NASA2002,
+  author       = {{NASA}},
+  title        = {Space Shuttle Reference: STS Launch},
+  year         = {2021},
+  howpublished = {\url{https://web.archive.org/web/20210203155140/https://spaceflight.nasa.gov/shuttle/reference/shutref/sts/launch.html}},
+  note         = {Archived February 3, 2021. Original site by NASA. Curator: Kim Dismukes; Responsible NASA Official: John Ira Petty. Accessed: 2025-07-14}
+}
+
+@misc{nse2025,
+  author       = {{New Space Economy}},
+  title        = {The Anatomy of a Launch Complex: A Comprehensive Analysis of Modern Spaceport Infrastructure and Operations},
+  howpublished = {\url{https://newspaceeconomy.ca/2025/06/22/the-anatomy-of-a-launch-complex-a-comprehensive-analysis-of-modern-spaceport-infrastructure-and-operations/}},
+  month        = jun,
+  day          = {22},
+  year         = {2025},
+  note         = {Published July 10, 2025; Accessed: 2025-07-13},
+}
+
+@article{naor1969,
+ ISSN = {00129682, 14680262},
+ URL = {http://www.jstor.org/stable/1909200},
+ abstract = {A queueing model--together with a cost structure--is presented, which envisages the imposition of tolls on newly arriving customers. It is shown that frequently this is a strategy which might lead to the attainment of social optimality.},
+ author = {P. Naor},
+ journal = {Econometrica},
+ number = {1},
+ pages = {15--24},
+ publisher = {[Wiley, Econometric Society]},
+ title = {The Regulation of Queue Size by Levying Tolls},
+ urldate = {2025-06-14},
+ volume = {37},
+ year = {1969}
+}
+
+@online{Raub2023,
+author = {Raub, Dakota},
+title = {Eastern Range Launch Pad Allocations Drive Innovation and Development},
+year = {2023},
+url = {https://www.patrick.spaceforce.mil/News/Article-Display/Article/3395711/eastern-range-launch-pad-allocations-drive-innovation-and-development/},
+note = {Accessed 5/25/2025}
+}
+
+@article{schul2017,
+  author={Schulman, John and Wolski, Filip and Dhariwal, Prafulla and Radford, Alec and Klimov, Oleg},
+  title={Proximal Policy Optimization Algorithms},
+  journal={arXiv preprint arXiv:1707.06347},
+  year={2017},
+  url={https://arxiv.org/abs/1707.06347}
+}
+
+
+@book{Sutt1998,
+  author = {Sutton, Richard S.~and Barto, Andrew G.},
+  biburl = {https://www.bibsonomy.org/bibtex/2f46601cf8b13d39d1378af0d79438b12/lanteunis},
+  edition = {Second},
+  interhash = {ac6b144aaec1819919a2fba9f705c852},
+  intrahash = {f46601cf8b13d39d1378af0d79438b12},
+  keywords = {},
+  publisher = {The MIT Press},
+  timestamp = {2019-07-13T10:11:53.000+0200},
+  title = {Reinforcement Learning: An Introduction},
+  url = {http://incompleteideas.net/book/the-book-2nd.html},
+  year = {2018 }
+}
+
+@article{Vick1961,
+  author       = {Vickrey, William},
+  title        = {Counterspeculation, Auctions, and Competitive Sealed Tenders},
+  journal      = {The Journal of Finance},
+  year         = {1961},
+  volume       = {16},
+  number       = {1},
+  pages        = {8--37},
+  month        = mar,
+  doi          = {10.1111/j.1540-6261.1961.tb02789.x},
+  url          = {https://cramton.umd.edu/market-design-papers/vickrey-counterspeculation-auctions-and-competitive-sealed-tenders.pdf},
+}

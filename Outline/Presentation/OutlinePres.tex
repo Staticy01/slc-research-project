@@ -1,0 +1,195 @@
+\documentclass{beamer}
+\usetheme{Madrid}
+\usepackage{graphicx}
+\title{Outline: Pricing Space Launch Complexes Through Reinforcement Learning}
+\author{Jonathan Lewis}
+\date{May 2025}
+
+\begin{document}
+
+\frame{\titlepage}
+
+\begin{frame}{Introduction and Motivation}
+\begin{itemize}
+    \item Pricing launchpads is difficult due to multiple potential uses.
+    \item Direct allocation is inefficient: firms may launch infrequently.
+    \item Pricing enables efficient, dynamic sharing of launchpads.
+    \item Challenge: how to assign value to a multi-use asset in a growing industry.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Theoretical Framework}
+\begin{itemize}
+    \item Each SLC behaves as a supply-constrained monopoly.
+    \item Two key pricing mechanisms:
+    \begin{itemize}
+        \item \textbf{Auctions}: highest bid wins access.
+        \item \textbf{Priority Pricing}: higher payers get priority.
+    \end{itemize}
+    \item Priority pricing example: mailing services (Harris and Raviv, 1981).
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Customer Considerations}
+\begin{itemize}
+    \item \textbf{Time to Launch ($\lambda$)}: Opportunity cost from pad usage time.
+    \item \textbf{Urgency ($\gamma$)}: Time-sensitive missions have high discounting.
+    \item \textbf{Entry}: If wait or prices are too high, customers may enter the market as competitors.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Seller Considerations}
+\begin{itemize}
+    \item \textbf{Objective}: Maximize revenue and deter entrants.
+    \item \textbf{Price Setting}: Can choose reserve prices or priority tier prices.
+    \item \textbf{Market Dynamics}: Loss of monopoly status if customers build SLCs.
+    \item \textbf{First-Best}: Optimal job scheduling = shortest tasks first.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Data and Simulation}
+\begin{itemize}
+    \item No real-world dataset: simulate environment.
+    \item Track agent interactions, state variables, and rewards.
+    \item If feasible, export to CSV
+\end{itemize}
+\end{frame}
+
+
+\begin{frame}{More on RL}
+  \begin{block}{Value Function}
+    Our estimate of an actions reward given a state $s_t$
+  \end{block}
+
+  \begin{block}{Policy Function}
+    The probability of choosing an action given the current state.
+    Can use a simple algorithm, or neural network.
+  \end{block}
+  
+
+  
+\end{frame}
+
+
+
+
+\begin{frame}{More on RL}
+  \begin{block}{Markov Decision Processes (MDP)}
+    \begin{itemize}
+    \item Sequential States, or time steps
+    \item Assumed that, given the present, the future is independent of the past.
+    \end{itemize}
+    \[
+    P(s_{t+1} \mid s_t, s_{t-1}, \dots, s_0) = P(s_{t+1} \mid s_t)
+    \]
+    Our policies only need to depend on the current state.
+  \end{block}
+
+  For simple examples of MDPs, where probabilities of each state are known, dynamic programming solves these problems. Reinforcement learning, through trial and error, approximates the solution. Bellman's value equation is as follows:
+
+  \[V^\pi(s) = R(s) + \gamma\Sigma_{s'}P(s'\mid s, \pi (s))V^\pi(s')  \]
+  
+
+  
+\end{frame}
+
+
+\begin{frame}{Reinforcement Learning Setup}
+\begin{itemize}
+    \item Environment defined by state variables:
+    \begin{itemize}
+        \item Launchpad usage
+        \item Number of firms
+        \item Competitor status
+         \item Fixed-Strategy buyers/sellers as needed
+    \end{itemize}
+    \item Agents: Seller + Buyers
+    \begin{itemize}
+        \item Buyers decide tier/bid
+        \item Seller sets prices
+    \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Challenges: Multi-Agent RL}
+\begin{block}{Multi-Agent Reinforcement Learning (MARL) introduces:}
+
+    \begin{itemize}
+        \item Non-stationarity
+        \item Convergence difficulty
+    \end{itemize}
+\end{block}
+
+
+
+
+\begin{block}{Workarounds:}
+    \begin{itemize}
+      \item Take steps to handle large action spaces:
+        \begin{itemize}
+        \item Treat buyer types as categories
+        \item Use Actor-Critic models for continuous action spaces
+        \end{itemize}
+       \item Train against opponents with fixed strategy, then iterate best responses.
+    \end{itemize}
+    
+\end{block}
+\end{frame}
+
+\begin{frame}{Multi-Agent Auction Test (Q-learning)}
+  \begin{block}{Recall}
+    \[ Q_k = \alpha(r_k - Q_{k-1}) \]
+  \end{block}
+  
+  
+  \begin{itemize}
+  \item Number of bidders: 10
+  \item $\alpha$ = 0.2
+  \item Number of rounds: 150,000
+
+    \begin{block}{Policy}
+      Softmax policy:
+
+      \[ \pi(a_i) = \frac{\mathrm{e}^{Q(a_i)}}{\sum_j \mathrm{e}^{Q(a_j)}} \]
+    \end{block}
+    
+    
+
+  \end{itemize}
+\end{frame}
+
+
+
+\begin{frame}{Test Result}
+  \includegraphics[width=\textwidth,height=0.8\textheight]{Plots/multi-agent-auction.png}
+\end{frame}
+
+\begin{frame}{Methods}
+\begin{itemize}
+    \item \textbf{Q-learning}: Tabular, simple, explodes in large spaces.
+    \item \textbf{Deep Q-Learning}: Neural network Q-function approximation.
+    \item \textbf{PPO}: Policy-based, stable learning, works with continuous prices.
+    \item \textbf{MARL Frameworks}: Explore algorithms from Albrecht et al. (2024).
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Procedure/Packages}
+  \begin{itemize}
+  \item Code will be in Julia using ReinforcementLearning.jl
+  \item PettingZoo in Python for Multi-agent RL
+  \item Papers and RL examples (including MARL)
+  \end{itemize}
+  
+\end{frame}
+
+
+\begin{frame}{Results to Report}
+\begin{itemize}
+    \item Revenue under each pricing strategy.
+    \item Emergent equilibrium strategies.
+    \item Policy interpretation from trained agents.
+\end{itemize}
+\end{frame}
+
+
+\end{document}

@@ -1,0 +1,89 @@
+
+\section{Testing Results}
+
+\subsection{Auction Results}
+
+One way to view an approach to an equilibrium in a multi-agent setting is through the Kullback-Leibler divergence, commonly refferred to as the KL divergence, which quantifies the difference between two probability distributions \citep{Dhina2023}. In reinforcement learning, the KL divergence is used to measure changes in policy---or an agent's strategy. A large KL divergence means that the agent had to drastically change its behavior based on its interactions.
+
+In our environment, the KL divergence lowering means that the policy is changing less---agents have found a mutual strategy that they can settle on. This is used in place of measuring rewards---the shape of which does not signify learning, since agents have conflicting goals.
+
+\begin{figure}  
+  \includegraphics[scale=0.6]{../Figures/Revenue-rewards.pdf}
+  \caption{The KL divergence across training episodes on the left. On the right, the average number of bidders exiting per training episode. The bidders consistently learn that exiting is too punishing with the current environment parameters.}
+  \label{fig:kl}
+\end{figure}
+
+Because of the non-stationary nature of a multi-agent environment, where bidders are learning in the face of other learners, learning might not appear to be very smooth, especially considering how many variables are present in the state of the environment. From figure \ref{fig:kl}, the KL divergence is low, but noisy. It does, however, gradually go down as agents interact with the environment more. The other factor is the algorithm has a parameter---called the entropy coefficient---that encourages exploration by the agent. 
+
+
+\begin{figure}[hbp]
+  \includegraphics[scale = 0.5]{../Figures/Bid-by-time.pdf}
+  \caption{This chart shows how bidding behavior changes as the expected waiting time, $\mu$, changes}
+  \label{fig:timechart}
+\end{figure}
+
+From figure \ref{fig:timechart}, we can see that the agents learned that shorter wait times allowed them to bid more aggressively. This is because a shorter wait time is equivalent to a lower cost, which can be considered a higher valuation.
+
+
+The center chart of the three---the KL divergence of the policy---represents how large of a step each policy update took. The policy took very large leaps at the beginning, and while there is noise in the chart, it trends downwards after about $5,000$ training episodes.
+
+\begin{figure}[hp]
+  \centering
+  \includegraphics[scale=0.6]{../Figures/Seller-revenue.pdf}
+  \caption{Post-training revenue from running the auction for $1000$ episodes}
+  \label{fig:auctionrev}
+\end{figure}
+
+The fluctuations in figure \ref{fig:auctionrev} are explained both by the stochastic nature of the environment as well as the strategy. PPO policies are a distribution of actions, and the agents are using a similar neural network to determine their bids. This distribution is also affected by the entropy coefficient, which is set at $\entcoef$\footnote{See Appendix A for a list of PPO parameters}, and leads to exploration and wider distributions for actions, as opposed to choosing the action with the highest reward.
+
+
+\begin{figure}[htp]
+  \centering
+  \includegraphics[scale = 0.5]{../Figures/Bid-by-urgency.pdf}
+  \caption{This chart shows how bidding behavior changes as the expected waiting cost---or urgency---changes}
+  \label{fig:urgency}
+\end{figure}
+
+An expected result from figure \ref{fig:urgency} shows that as waiting becomes expensive and projects become more urgent, agents learned to bid more aggressively.
+
+
+
+\begin{figure}[htp]
+  \centering
+  \includegraphics[scale=0.5]{../Figures/Bid-by-project-type.pdf}
+  \label{fig:type}
+  \caption{The average bid for each type of project. Only two types of projects were used in this simulation.}
+\end{figure}
+
+
+  Finally, from figure \ref{fig:type} that, because bidding agents can observe the project type, they learn that one allows for a much higher bid. The reason for this is the difference in urgency. Projects that are being sent to an astral body such as the International Space Station; the Moon; and, sometime soon, Mars; face a time-sensitive launch window that would cause a huge loss in utility if missed.
+
+
+  \subsection{Priority Queue Results}
+\begin{figure}
+   \includegraphics[scale = 0.5]{../Figures/PriPrice-rewards2.pdf}
+\caption{Showing the revenue earned by the reinforcement learning seller. The rewards plateau below the revenue of the auction}
+\label{fig:priorityrev}
+\end{figure}
+
+\begin{figure}
+   \includegraphics[scale=0.5]{../Figures/prices-qlength2.pdf}
+\caption{}
+\label{fig:qlen}
+\end{figure}
+
+  Because the priority queue environment was modeled as a single agent reinforcement learning problem, the convergence to an optimal strategy is much smoother. As seen by the rewards chart, there are very few fluctuations. One limitation is that it is not necessarily the case that the buyers entering the queue are best responding because they are following a fixed strategy.
+
+  What we notice is that the seller learns to price the queues such that they are all about the same length, and the price difference between the queues shows effective control over queue lengths. It is of note that this result occurs even though the actual length of the queues has nothing to do with the reward of the agent. It observes the queue length, makes a choice, and learns that it gets the highest payoff when the queue lengths are about equal.
+
+
+Outside the subject of this report, the significance of the single agent problem is a demonstration that it can be used for optimal control problems around dynamic pricing.
+
+
+\section{Concluding Remarks}
+
+It has been shown that reinforcement learning agents can achieve strategies in a complicated environment that produce results that match intuition. The priority pricing seller is able to learn to control prices in a way that increases his revenue given a fixed buying strategy, and bidders are able to learn to bid based on the costs that they are ``dealt'' from the environment.
+
+The auction format achieved the most revenue out of the two pricing strategies, which can be expected, as the SLC seller does not have to generalize among customers with his choice of prices.
+
+

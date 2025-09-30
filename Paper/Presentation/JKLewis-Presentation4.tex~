@@ -1,0 +1,210 @@
+\documentclass{beamer}
+\usetheme{Madrid}
+\usepackage{graphicx}
+
+\usepackage{natbib}
+\title{Pricing Space Launch Complexes Through Reinforcement Learning}
+\author{Jonathan Lewis}
+\date{July 2025}
+\newcommand{\R}{\mathcal{R}}
+\begin{document}
+
+\frame{\titlepage}
+
+\begin{frame}{What is an SLC?}
+  A Space Launch Complex---or an SLC---is an integrated facility from which to launch rockets from. It consists of the following:
+  \begin{itemize}
+    \item The launch-pad, along with the rocket mount and other supporting structures
+    \item An assembly building, where manufactured rocket parts are assembled to be transported to the launch pad
+    \item A transportation system that that carries the rocket from the assembly to the pad\footnote{see \cite{nse2025}}
+  \end{itemize}  
+
+\end{frame}
+
+\begin{frame}{SLC Locations}
+\begin{block}{Cape Canaveral Space Force Base}
+ Cape Canaveral is the primary space port this project concerns.
+ \begin{itemize}
+   \item The Space Coast is near the equator, which generates more spin for better launches
+    \item Rockets launch with the spin of the Earth, allowing for less fuel needed to reach orbit
+    \item Launches occur over the Atlantic Ocean---if anything goes wrong, populated areas are safer.
+  \end{itemize}
+\end{block}
+\end{frame}
+
+\begin{frame}{SLC Locations}
+\begin{block}{Vandenberg Space Force Base}
+  Vandenberg is the space port in California, but it is on the west coast, meaning launches are against Earth's rotation.
+
+  It turns out, the Vandenberg space port is offering a different type of launch.
+  \begin{itemize}
+  \item Primarily used for polar orbits: rockets launch southward, over ocean, and cross both poles of the Earth
+  \item Polar orbits are used for weather forecasting and can observe the Earth quickly
+  \item This type of launch is not easily achievable in Cape Canaveral
+  \end{itemize}
+\end{block}
+\end{frame}
+
+
+\begin{frame}{Specialized vs Clean Pads}
+ Many SLCs are specifically designed for a particular class of launch vehicle
+  \begin{itemize}
+    \item SLC-40, owned by SpaceX, is built around the Falcon 9 and Heavy rockets
+    \item SpaceX's Starbase in the Texas SLC, by contrast, is designed for testing the Starship rocket---considerable conversion cost would need to be incurred to switch.
+  \end{itemize}
+
+  Some SLCs, however, are being refurbished to include a modular design:
+  \begin{itemize}
+  \item SLC-39B, owned by NASA for the Artemis missions, is adopting a ``clean pad'' philosophy\footnote{see \cite{Deiss2023}}.
+  \item Necessary components to a space launch are provided, but an individual rockets' needs must be met by the firm launching.
+  \end{itemize}
+\end{frame}
+
+
+\begin{frame}{Some Theory}
+  \begin{block}{Durable Goods Monopoly}
+    The SLC can be viewed as a durable good. If it is sold to a buyer, it is not used up.
+
+    \textbf{Coase Conjecture:} Given a durable good that cannot be resold, a seller cannot price high in the first period and gradually lower it, because buyers can simply learn to wait for the price to drop. 
+  \end{block}
+
+  Is this a problem for selling a SLC? Thankfully, no:
+  \begin{itemize}
+  \item If a durable goods monopolist takes on the depreciation and rents instead of sells, he is now a non-durable good monopolist selling a service (access to the SLC)
+  \item Coase's conjecture applies when there is no reason for the buyers to believe that production has an upward bound.\footnote{see \cite{Bulow1982}}
+  
+  \end{itemize}
+ 
+  
+  
+\end{frame}
+
+\begin{frame}{Pricing Schemes}
+\begin{block}{Price Differentiation}
+  \begin{itemize}
+  \item Assuming that the potential demand to use a SLC exceeds the supply of available SLCs, we would like to sell to high-valuation buyers first
+  \item Auction formats naturally allow for this differentiation of types
+    \item Another approach is to set tiers of prices and give priority to the higher price tiers.
+  \end{itemize}
+\end{block}
+
+\begin{block}{Lump-Sum or Rental Rates}
+  What does a bid represent? Should the buyer just pay for a time slot? No:
+  \begin{itemize}
+  \item Any fixed-period time slot is not guaranteed. Delays can happen and prevent other firms from launching on time
+  \item Delays create opportunity cost---one firm using the pad denys the seller the ability to give access to another firm.
+    \item Time-based payment can ensure fast projects get done first.
+  \end{itemize}
+  
+\end{block}
+
+
+\end{frame}
+
+\begin{frame}
+\begin{block}{RL Environments}
+  \begin{itemize}
+  \item Keeping the two environments: a model of a sorted auction with RL bidders and a model of pricing queues with an RL seller.
+    \item Buyers' projects are classified into two project types: satellite projects and astral body missions.
+  \item The buyers' expected revenue has become more heterogeneous. It is now a uniform distribution between ranges specific to project types.
+    \item Before this, expected revenue could take on two values---buyers were basically identical.
+  \end{itemize}
+\end{block}
+
+\end{frame}
+
+\begin{frame}{Sorted Auction Results}
+  \begin{block}{Training Reward Results}
+  \centering
+  \includegraphics[width=\textwidth,height=0.5\paperheight]{../../Figures/Revenue-rewards.pdf}
+  \end{block}
+\end{frame}
+
+
+
+
+\begin{frame}{Sorted Auction Results}
+  \begin{block}{Training Reward Results}
+  \centering
+  \includegraphics[width=\textwidth,height=0.5\paperheight]{../../Figures/Bid-by-time.pdf}
+  \end{block}
+
+\end{frame}
+
+
+\begin{frame}{Sorted Auction Results}
+  \begin{block}{Training Reward Results}
+  \centering
+  \includegraphics[width=\textwidth,height=0.5\paperheight]{../../Figures/Bid-by-project-type.pdf}
+  \end{block}
+
+\end{frame}
+
+
+\begin{frame}{Sorted Auction Results}
+
+  \begin{block}{Seller Revenue}
+    \begin{itemize}
+    \item The seller acquires more revenue than previously.
+    \item The other charts at this time are irrelevant. The results are too inconsistent.
+    \end{itemize}
+  \end{block}
+  
+\end{frame}
+
+
+
+
+\begin{frame}{Priority Pricing Environment}
+
+  \begin{block}{Description of Environment}
+    \begin{itemize}
+    \item A pricing model consisting of two or more queues where the higher-tier queues take priority over lower tiers.
+    \item Firms arrive to the SLC following a poisson distribution at rate $\lambda = 3$.
+    \item Expected profit is calculated similarly to the reward function in the auction environment.
+    \item Features of firms are identical to the auction environment but are not learners---they simply choose the queue with the highest expected profit and leave if there are only losses.
+    \end{itemize}
+  \end{block}
+
+\end{frame}
+
+
+
+\begin{frame}{Test Result}
+  \begin{block}{Training Reward Results}
+  \centering
+  \includegraphics[width=0.8\textwidth,height=0.65\paperheight]{../../Figures/PriPrice-rewards2.pdf}
+  \end{block}
+\end{frame}
+
+
+\begin{frame}{Test Result}
+  \begin{block}{Queue Lengths and Price Levels}
+  \centering
+  \includegraphics[width=0.8\textwidth,height=0.65\paperheight]{../../Figures/prices-qlength2.pdf}
+  \end{block}
+\end{frame}
+
+
+\begin{frame}{Priority Pricing Environment Results}
+
+  
+    \begin{itemize}
+    \item The changes to buyer features improved the model, since there are more distinctions between buyers
+    \item Rewards of the seller are higher, and the buyers are sorting into queues
+  
+    \end{itemize}
+  
+
+\end{frame}
+
+  
+
+\begin{frame}{References}
+  \bibliographystyle{chicago}
+  \bibliography{../References}
+  
+\end{frame}
+
+
+\end{document}

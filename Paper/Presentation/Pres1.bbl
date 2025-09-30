@@ -1,0 +1,14 @@
+\begin{thebibliography}{}
+
+\bibitem[\protect\citeauthoryear{Naor}{Naor}{1969}]{naor1969}
+Naor, P. (1969).
+\newblock The regulation of queue size by levying tolls.
+\newblock {\em Econometrica\/}~{\em 37\/}(1), 15--24.
+
+\bibitem[\protect\citeauthoryear{Schulman, Wolski, Dhariwal, Radford, and
+  Klimov}{Schulman et~al.}{2017}]{schul2017}
+Schulman, J., F.~Wolski, P.~Dhariwal, A.~Radford, and O.~Klimov (2017).
+\newblock Proximal policy optimization algorithms.
+\newblock {\em arXiv preprint arXiv:1707.06347\/}.
+
+\end{thebibliography}

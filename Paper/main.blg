@@ -1,0 +1,55 @@
+This is BibTeX, Version 0.99d (TeX Live 2022/dev/Debian)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: main.aux
+The style file: chicago.bst
+Database file #1: References.bib
+Warning--entry type for "Raub2023" isn't style-file defined
+--line 104 of file References.bib
+Warning--no number and no volume in Dhina2023
+Warning--page numbers missing in Dhina2023
+Warning--no number and no volume in HarrRav1981
+Warning--page numbers missing in HarrRav1981
+Warning--no number and no volume in schul2017
+Warning--page numbers missing in schul2017
+You've used 10 entries,
+            2861 wiz_defined-function locations,
+            682 strings with 6290 characters,
+and the built_in function-call counts, 5737 in all, are:
+= -- 485
+> -- 355
+< -- 0
++ -- 100
+- -- 130
+* -- 451
+:= -- 1097
+add.period$ -- 32
+call.type$ -- 10
+change.case$ -- 65
+chr.to.int$ -- 10
+cite$ -- 16
+duplicate$ -- 165
+empty$ -- 369
+format.name$ -- 138
+if$ -- 1021
+int.to.chr$ -- 1
+int.to.str$ -- 0
+missing$ -- 7
+newline$ -- 55
+num.names$ -- 100
+pop$ -- 36
+preamble$ -- 1
+purify$ -- 125
+quote$ -- 0
+skip$ -- 176
+stack$ -- 0
+substring$ -- 293
+swap$ -- 54
+text.length$ -- 0
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 200
+warning$ -- 6
+while$ -- 103
+width$ -- 0
+write$ -- 136
+(There were 7 warnings)

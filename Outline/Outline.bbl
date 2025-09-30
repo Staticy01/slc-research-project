@@ -1,0 +1,32 @@
+\begin{thebibliography}{}
+
+\bibitem[\protect\citeauthoryear{Albrecht, Christianos, and Sch\"afer}{Albrecht
+  et~al.}{2024}]{marl-book}
+Albrecht, S.~V., F.~Christianos, and L.~Sch\"afer (2024).
+\newblock {\em Multi-Agent Reinforcement Learning: Foundations and Modern
+  Approaches}.
+\newblock MIT Press.
+
+\bibitem[\protect\citeauthoryear{Harris and Raviv}{Harris and
+  Raviv}{1981}]{HarrRav1981}
+Harris, M. and A.~Raviv (1981).
+\newblock A theory of monopoly pricing schemes with demand uncertainty.
+\newblock {\em The American Economic Review\/}.
+
+\bibitem[\protect\citeauthoryear{Naor}{Naor}{1969}]{naor1969}
+Naor, P. (1969).
+\newblock The regulation of queue size by levying tolls.
+\newblock {\em Econometrica\/}~{\em 37\/}(1), 15--24.
+
+\bibitem[\protect\citeauthoryear{Schulman, Wolski, Dhariwal, Radford, and
+  Klimov}{Schulman et~al.}{2017}]{schul2017}
+Schulman, J., F.~Wolski, P.~Dhariwal, A.~Radford, and O.~Klimov (2017).
+\newblock Proximal policy optimization algorithms.
+\newblock {\em arXiv preprint arXiv:1707.06347\/}.
+
+\bibitem[\protect\citeauthoryear{Sutton}{Sutton}{2018}]{Sutt1998}
+Sutton, Richard S.~and~Barto, A.~G. (2018).
+\newblock {\em Reinforcement Learning: An Introduction\/} (Second ed.).
+\newblock The MIT Press.
+
+\end{thebibliography}

@@ -1,0 +1,50 @@
+\section{Models}
+
+When comparing the results of each pricing mechanism, I ignore the marginal cost to the SLC owner, since we can assume the marginal cost curve is similar enough in both instances. Also, marginal cost per project is ignored for the bidder, because the main concern is the rental rate they spend for their pad time and their cost of waiting for the pad to become available.
+
+Buyers face a symmetrical game where heterogeneity of buyers comes from the properties of each project. Projects fall under one of two categories: satellite launches and astral body missions. Buyers are assigned projects at random, and these projects are composed of a revenue amount; a waiting cost, which can be interpreted as the urgency to get the project up into orbit; and an expected ``service'' time, $\mu$. The revenues are distributed uniformally, as well as the launch times. Because launches towards an astral body are more time sensitive, I assign these launches a higher urgency.
+
+
+
+\subsection{Queue-Based Auction Model}
+
+The first pricing model we will consider is a queue-based auction model. For this simulation, I assume that firms all arrive simultaneously with a project they would like to launch. The format is a sealed-bid auction where each firm bids a rental rate, $b$, by which the bidders are then sorted such that the highest rental rate gets first access. In this sense, the auction is an all-price, sealed-bid auction. For simplicity of the action space, we will assume that firms cannot exchange places after placing their bid. Each player is aware of his own project type, revenue valuation, his project's urgency, and the total number of bidders at the pad.
+
+While heterogeneity will exist between project revenues, urgencies, and waiting times, one can assume that---given the same expected revenue and urgency---firms with lower set-up time can afford to bid more aggressively and will place themselves further in line than those with slower projects or projects with higher risk of delays. Likewise, firms with a higher urgency will bid higher as well. For the simulation to be successful, astral-body firms should pay more due to a higher urgency, and projects within the same category should have higher bids when they have shorter times at the pad. 
+
+\subsubsection{The Auction Game Loop}
+
+The simulated auction environment is as follows: the environment allows for five possible bidders, and each bidder has five projects they intend to launch. This translates to five auction rounds per game---an ``episode'' in reinforcement learning. No reserve price is set, so bidders can bid as low as they want. Bidding $0$, however, is interpreted as the buyer exiting the auction. In fact, the interpretation of the game state is that the bidder has moved to a different SLC by bidding $0$. They take on a fixed cost of moving their operations, and they simply launch their projects for the rest of the episode.
+
+The remaining bidders are then sorted by the amount of their bid. The rockets are then launched in sequence, and the $n$th bidder's reward is calculated with the following function:
+
+\[G_n = \mathcal{R}_n - \delta\sum^{n-1}_{i=1}w_i - p_nw_n\]
+
+where $(n-1)$ is the number of other buyers ahead in the queue, $p_n$ is the rental rate, and $w$ is the time the firm takes to launch. The time, $w$ is an exponential random variable with a rate of $\frac{1}{\mu_n}$
+
+This is a modified version of a customer's net gain as specified in \textit{The Regulation of Queue Size by Levying Tolls} by \cite{naor1969}, the original equation is as follows:
+
+\[ G_{n+1} = \mathcal{R}_{n+1} - (n+1)\delta \frac{1}{\mu} \]
+
+In short, the environment is set up as a queueing problem with heterogeneity in the waiting costs and benefit. The goal of a pricing strategy is determining an order that benefits consumers while creating a source of revenue for the SLC owner.
+
+Firstly, the reward of bidding agents can be seen as revenue, each launch project faces it's own waiting cost, $\delta$---determined by the time sensitivity of their mission, and their payoff or reward is modeled as follows:
+
+For the reinforcement learning bidder, this equation represents the reward function. Each bidder samples actions and finds their payoff, which they then adjust using a Proximal Policy Optimization algorithm.
+
+
+
+\subsection{Priority-Queueing Model}
+
+One of the issues with the auction model is that I assume buyers come together and simultaneously sort themselves by price. The result is much of the purchasing are speculative deadlines---there is a scheduled time that the buyers must bid, and they must determine at that time when they believe they might launch. For example, imagine an auction to determine order every six months. If a firm does not enter in January, they must wait until June before they can enter. As a result, another approach is letting the SLC owner set prices to enter the line for the pad. Creating pay-to-enter queues, where higher priced queues gain access to the pad first. For this model, a reinforcement learning (RL) agent sets prices for a pre-determined number of queues; buyers arrive in a poisson process, where they follow a fixed strategy of entering the queue that nets them the highest expected payoff given the length of each queue.
+
+\subsubsection{Priority Pricing Game Loop}
+
+The SLC owner sets a price for each priority tier specified in the simulation. For this paper, I have three priority tiers, so the SLC owner sets three prices. At each time step, a random amount of buyers arrive at the SLC following a Poisson distribution with the parameter $\lambda$ set to three. Unlike the auction environment, I have the buyers following a simple fixed strategy. I assume they can observe the number of launches before them, given which tier they enter. For each of the tiers, the following is calculated:
+
+
+\[G_n = \mathcal{R} - \delta\sum^{n-1}_{i=1}\mu_i - p_n\mu_n\]
+
+where $n$ is the buyer's place in line, were they to enter the queue. The fixed strategy is to calculate this amount, then purchase the tier that allows for the highest expected payoff and not enter at all if that highest payoff results in a loss.
+
+At each step in the game, the next firm in line is launched. After three steps, all of the queues are cleared.

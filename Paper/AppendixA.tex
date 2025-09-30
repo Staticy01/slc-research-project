@@ -1,0 +1,97 @@
+\newpage
+\appendix
+
+
+\section{Environment}
+
+According to \textit{The Regulation of Queue Size by Levying Tolls} by \cite{naor1969}, a customer's net gain when they observe $n$ other customers in queue, is
+
+\[ G_{n+1} = \mathcal{R}_{n+1} - (n+1)\delta \frac{1}{\mu} \]
+
+where $\mathcal{R}$ is a reward, $\delta$ is a waiting cost, and $\mu$ is the expected service time per customer. This equation is the basis of the reward functions of the buying firms, as specified in earlier sections. I chose to use a flat waiting cost, rather than a proper discounting for two reasons: first, it allows for faster computations, which help scale the computing times when running for thousands of episodes, and second, the waiting cost is not an interest rate. Indeed, it represents the patience of a consumer Naor's example. This is why I specifically refer to it as urgency. In this way, rewards are seen as utility, where revenue is a unit measurement in this case.
+
+For the buyer, the state space will consists of the waiting cost, $\delta$; the expected time to launch, which is divided by the maximum possible waiting time to keep the observation between $0$ and $1$; and the number of firms in that are bidding each round.
+
+The auction environment was developed using Python's PettingZoo API from \cite{terry2021}, while the priority pricing environment was a custom environment using the Gymnasium API from \cite{towers2024}
+
+For the priority-pricing seller, their observations consist only of the number of buyers in each queue as new ones enter. Prices are set before the arrival of buyers, so the seller does not need to observe the number of new arrivals.
+
+\subsection{Buyers}
+
+\begin{table}[h]
+\centering
+\caption{Project Parameters}
+\label{tab:parameters}
+\begin{tabular}{lccc}
+\hline
+ & \multicolumn{2}{c}{Revenue Parameters} \\
+Type & Min Rev & Max Rev \\ 
+\hline
+Satellite & \minrev & \maxrev  \\
+Astral Body & \minrev & \maxrev   \\
+\hline
+\end{tabular}
+
+\vspace{0.5cm}
+
+\begin{tabular}{lcccc}
+        \hline
+        & \multicolumn{4}{c}{Time and Urgency Parameters} \\
+        Type  & Min Time & Max Time & Urg Low & Urg High \\
+        \hline
+        Satellite &  \mintime & \maxtime & \saturglow & \saturghigh \\
+        Astral Body & \mintime & \maxtime & \astraluglow & \astralughigh \\
+        \hline
+\end{tabular}
+
+\end{table}
+
+Buyer characteristics are represented in the simulation as Python objects. When a buyer is created, they have a method where a project is created. This project is chosen at random, and it's parameters are shown in Table \ref{tab:parameters}
+
+\subsection{Value Functions}
+
+
+In reinforcement learning, a \textit{value function} estimates how good it is for an agent to be in a given state---or to perform a certain action in a given state---with the goal of maximizing cumulative future rewards. Formally, the state-value function $V^\pi(s)$ under a policy $\pi$ is defined as the expected return when starting in state $s$ and following policy $\pi$ in the next step. The following function is used to estimate the value a given state:
+
+
+\[
+V^\pi(s) = \mathbb{E}_\pi \left[ \sum_{t=0}^{\infty} \gamma^t R_{t+1} \mid S_0 = s \right],
+\]
+\indent where $\gamma \in [0,1]$ is the discount factor, and $R_{t+1}$ is the reward received at time $t+1$. Similarly, the action-value function $Q^\pi(s,a)$ gives the expected return starting from state $s$, taking action $a$, and thereafter following policy $\pi$:
+\[
+Q^\pi(s, a) = \mathbb{E}_\pi \left[ \sum_{t=0}^{\infty} \gamma^t R_{t+1} \mid S_0 = s, A_0 = a \right].
+\]
+
+$Q^\pi(s, a)$ is the basis of Q-learning algorithms, where the value of choosing an action at a given state is estimated, and a learning agent chooses the greediest action, or the highest Q-value.
+
+
+\subsection{Actor-Critic}
+
+Many modern algorithms for reinforcement learning use an actor-critic architecture. This involves separating the value function from the policy, allowing an ``actor'' network to make decisions and determine the distribution of actions, and a ``critic'' that estimates the value of a state given rewards received by the actor. These are typically separate neural networks in practice.
+
+\subsection{PPO}
+
+Buyers learn through a centralized policy algorithm called Proximal Policy Optimization, or PPO, and is one of the most popular reinforcement learning algorithms. It is developed by \cite{schul2017} and is characterized by a clipped objective function. In particular,
+
+\[
+L^{CLIP}(\theta) = \hat{\mathbb{E}}_t\left[\min(r_t(\theta)\hat{A}_t, \text{clip}(r_t(\theta), 1-\epsilon, 1+\epsilon)\hat{A}_t  \right]
+\]
+
+Where $r(\theta)$ is a ratio of the probabilites of choosing an action under the the old and new policy; $\hat{A}$ is an advantage function, or the difference between the estimated value of a state and the reward that was produced from taking an action; and $\epsilon$ is the clipping coefficient. For our auction simulation, the clipping coefficient is $\clipcoef$ The idea is that any change in probability of choosing an action in a given state must not be large.
+
+This clip function is then plugged in to minimize the following loss function:
+
+\[
+    -L_t^{CLIP + VF + S}(\theta) = \hat{\mathbb{E}}_t\left[ -L_t^{CLIP} + c_1L_t^{VF}(\theta) - c_2S[\pi_\theta](s_t)  \right]
+    \]
+
+where, $L_t^{CLIP}$ is the function mentioned previously; $L_t^{VF}$ is a squared-error value function; $S$ is an ``entropy bonus'' that encourages exploration; and $c_1$ and $c_2$ are parameter weights that determine the importance of the value function and exploration. In the auction simulation, for example, $c_1 = \vfcoef$ and $c_2 = \entcoef$
+  
+
+The implementation of PPO is primarily through CleanRL by \cite{huang2022}.
+
+
+
+
+
+

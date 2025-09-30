@@ -1,0 +1,484 @@
+PREFIX=/home/jlewis/Project/JKLewis/miniforge
+Unpacking payload ...
+Extracting _libgcc_mutex-0.1-conda_forge.tar.bz2
+Extracting ca-certificates-2025.4.26-hbd8a1cb_0.conda
+Extracting ld_impl_linux-64-2.43-h712a8e2_4.conda
+Extracting libgomp-15.1.0-h767d61c_2.conda
+Extracting pybind11-abi-4-hd8ed1ab_3.tar.bz2
+Extracting python_abi-3.12-7_cp312.conda
+Extracting tzdata-2025b-h78e105d_0.conda
+Extracting _openmp_mutex-4.5-2_gnu.tar.bz2
+Extracting libgcc-15.1.0-h767d61c_2.conda
+Extracting c-ares-1.34.5-hb9d3cd8_0.conda
+Extracting libexpat-2.7.0-h5888daf_0.conda
+Extracting libffi-3.4.6-h2dba641_1.conda
+Extracting libgcc-ng-15.1.0-h69a702a_2.conda
+Extracting libiconv-1.18-h4ce23a2_1.conda
+Extracting liblzma-5.8.1-hb9d3cd8_1.conda
+Extracting libstdcxx-15.1.0-h8f9b012_2.conda
+Extracting libzlib-1.3.1-hb9d3cd8_2.conda
+Extracting ncurses-6.5-h2d0b736_3.conda
+Extracting openssl-3.5.0-h7b32b05_1.conda
+Extracting reproc-14.2.5.post0-hb9d3cd8_0.conda
+Extracting bzip2-1.0.8-h4bc722e_7.conda
+Extracting cpp-expected-1.1.0-hff21bea_1.conda
+Extracting fmt-11.1.4-h07f6e7f_1.conda
+Extracting keyutils-1.6.1-h166bdaf_0.tar.bz2
+Extracting libedit-3.1.20250104-pl5321h7949ede_0.conda
+Extracting libev-4.33-hd590300_2.conda
+Extracting libnsl-2.0.1-hd590300_0.conda
+Extracting libsolv-0.7.32-h7955e40_2.conda
+Extracting libsqlite-3.49.2-hee588c1_0.conda
+Extracting libssh2-1.11.1-hcf80075_0.conda
+Extracting libstdcxx-ng-15.1.0-h4852527_2.conda
+Extracting libuuid-2.38.1-h0b41bf4_0.conda
+Extracting libxcrypt-4.4.36-hd590300_1.conda
+Extracting lz4-c-1.10.0-h5888daf_1.conda
+Extracting lzo-2.10-hd590300_1001.conda
+Extracting readline-8.2-h8c095d6_2.conda
+Extracting reproc-cpp-14.2.5.post0-h5888daf_0.conda
+Extracting simdjson-3.12.3-h84d6215_0.conda
+Extracting tk-8.6.13-noxft_h4845f30_101.conda
+Extracting yaml-cpp-0.8.0-h3f2d84a_0.conda
+Extracting zstd-1.5.7-hb8e6e7a_2.conda
+Extracting icu-75.1-he02047a_0.conda
+Extracting krb5-1.21.3-h659f571_0.conda
+Extracting libnghttp2-1.64.0-h161d5f1_0.conda
+Extracting nlohmann_json-3.11.3-he02047a_1.conda
+Extracting python-3.12.10-h9e4cc4f_0_cpython.conda
+Extracting libcurl-8.13.0-h332b0f4_0.conda
+Extracting libxml2-2.13.8-h4bc477f_0.conda
+Extracting menuinst-2.2.0-py312h7900ff3_0.conda
+Extracting archspec-0.2.5-pyhd8ed1ab_0.conda
+Extracting boltons-24.0.0-pyhd8ed1ab_1.conda
+Extracting brotli-python-1.1.0-py312h2ec8cdc_2.conda
+Extracting certifi-2025.4.26-pyhd8ed1ab_0.conda
+Extracting charset-normalizer-3.4.2-pyhd8ed1ab_0.conda
+Extracting colorama-0.4.6-pyhd8ed1ab_1.conda
+Extracting distro-1.9.0-pyhd8ed1ab_1.conda
+Extracting frozendict-2.4.6-py312h66e93f0_0.conda
+Extracting hpack-4.1.0-pyhd8ed1ab_0.conda
+Extracting hyperframe-6.1.0-pyhd8ed1ab_0.conda
+Extracting idna-3.10-pyhd8ed1ab_1.conda
+Extracting jsonpointer-3.0.0-py312h7900ff3_1.conda
+Extracting libarchive-3.7.7-h75ea233_4.conda
+Extracting packaging-25.0-pyh29332c3_1.conda
+Extracting platformdirs-4.3.8-pyhe01879c_0.conda
+Extracting pluggy-1.5.0-pyhd8ed1ab_1.conda
+Extracting pycosat-0.6.6-py312h66e93f0_2.conda
+Extracting pycparser-2.22-pyh29332c3_1.conda
+Extracting pysocks-1.7.1-pyha55dd90_7.conda
+Extracting ruamel.yaml.clib-0.2.8-py312h66e93f0_1.conda
+Extracting setuptools-80.1.0-pyhff2d567_0.conda
+Extracting truststore-0.10.1-pyh29332c3_0.conda
+Extracting wheel-0.45.1-pyhd8ed1ab_1.conda
+Extracting cffi-1.17.1-py312h06ac9bb_0.conda
+Extracting h2-4.2.0-pyhd8ed1ab_0.conda
+Extracting jsonpatch-1.33-pyhd8ed1ab_1.conda
+Extracting libmamba-2.1.1-h430c389_0.conda
+Extracting pip-25.1.1-pyh8b19718_0.conda
+Extracting ruamel.yaml-0.18.10-py312h66e93f0_0.conda
+Extracting tqdm-4.67.1-pyhd8ed1ab_1.conda
+Extracting libmambapy-2.1.1-py312h07448e0_0.conda
+Extracting mamba-2.1.1-had4a41a_0.conda
+Extracting zstandard-0.23.0-py312h66e93f0_2.conda
+Extracting conda-package-streaming-0.11.0-pyhd8ed1ab_1.conda
+Extracting urllib3-2.4.0-pyhd8ed1ab_0.conda
+Extracting requests-2.32.3-pyhd8ed1ab_1.conda
+Extracting conda-package-handling-2.4.0-pyh7900ff3_2.conda
+Extracting conda-25.3.0-py312h7900ff3_0.conda
+Extracting conda-libmamba-solver-25.3.0-pyhd8ed1ab_0.conda
+
+Installing base environment...
+
+Transaction
+
+  Prefix: /home/jlewis/Project/JKLewis/miniforge
+
+  Updating specs:
+
+   - _libgcc_mutex==0.1=conda_forge
+   - ca-certificates==2025.4.26=hbd8a1cb_0
+   - ld_impl_linux-64==2.43=h712a8e2_4
+   - libgomp==15.1.0=h767d61c_2
+   - pybind11-abi==4=hd8ed1ab_3
+   - python_abi==3.12=7_cp312
+   - tzdata==2025b=h78e105d_0
+   - _openmp_mutex==4.5=2_gnu
+   - libgcc==15.1.0=h767d61c_2
+   - c-ares==1.34.5=hb9d3cd8_0
+   - libexpat==2.7.0=h5888daf_0
+   - libffi==3.4.6=h2dba641_1
+   - libgcc-ng==15.1.0=h69a702a_2
+   - libiconv==1.18=h4ce23a2_1
+   - liblzma==5.8.1=hb9d3cd8_1
+   - libstdcxx==15.1.0=h8f9b012_2
+   - libzlib==1.3.1=hb9d3cd8_2
+   - ncurses==6.5=h2d0b736_3
+   - openssl==3.5.0=h7b32b05_1
+   - reproc==14.2.5.0post0=hb9d3cd8_0
+   - bzip2==1.0.8=h4bc722e_7
+   - cpp-expected==1.1.0=hff21bea_1
+   - fmt==11.1.4=h07f6e7f_1
+   - keyutils==1.6.1=h166bdaf_0
+   - libedit==3.1.20250104=pl5321h7949ede_0
+   - libev==4.33=hd590300_2
+   - libnsl==2.0.1=hd590300_0
+   - libsolv==0.7.32=h7955e40_2
+   - libsqlite==3.49.2=hee588c1_0
+   - libssh2==1.11.1=hcf80075_0
+   - libstdcxx-ng==15.1.0=h4852527_2
+   - libuuid==2.38.1=h0b41bf4_0
+   - libxcrypt==4.4.36=hd590300_1
+   - lz4-c==1.10.0=h5888daf_1
+   - lzo==2.10=hd590300_1001
+   - readline==8.2=h8c095d6_2
+   - reproc-cpp==14.2.5.0post0=h5888daf_0
+   - simdjson==3.12.3=h84d6215_0
+   - tk==8.6.13=noxft_h4845f30_101
+   - yaml-cpp==0.8.0=h3f2d84a_0
+   - zstd==1.5.7=hb8e6e7a_2
+   - icu==75.1=he02047a_0
+   - krb5==1.21.3=h659f571_0
+   - libnghttp2==1.64.0=h161d5f1_0
+   - nlohmann_json==3.11.3=he02047a_1
+   - python==3.12.10=h9e4cc4f_0_cpython
+   - libcurl==8.13.0=h332b0f4_0
+   - libxml2==2.13.8=h4bc477f_0
+   - menuinst==2.2.0=py312h7900ff3_0
+   - archspec==0.2.5=pyhd8ed1ab_0
+   - boltons==24.0.0=pyhd8ed1ab_1
+   - brotli-python==1.1.0=py312h2ec8cdc_2
+   - certifi==2025.4.26=pyhd8ed1ab_0
+   - charset-normalizer==3.4.2=pyhd8ed1ab_0
+   - colorama==0.4.6=pyhd8ed1ab_1
+   - distro==1.9.0=pyhd8ed1ab_1
+   - frozendict==2.4.6=py312h66e93f0_0
+   - hpack==4.1.0=pyhd8ed1ab_0
+   - hyperframe==6.1.0=pyhd8ed1ab_0
+   - idna==3.10=pyhd8ed1ab_1
+   - jsonpointer==3.0.0=py312h7900ff3_1
+   - libarchive==3.7.7=h75ea233_4
+   - packaging==25.0=pyh29332c3_1
+   - platformdirs==4.3.8=pyhe01879c_0
+   - pluggy==1.5.0=pyhd8ed1ab_1
+   - pycosat==0.6.6=py312h66e93f0_2
+   - pycparser==2.22=pyh29332c3_1
+   - pysocks==1.7.1=pyha55dd90_7
+   - ruamel.yaml.clib==0.2.8=py312h66e93f0_1
+   - setuptools==80.1.0=pyhff2d567_0
+   - truststore==0.10.1=pyh29332c3_0
+   - wheel==0.45.1=pyhd8ed1ab_1
+   - cffi==1.17.1=py312h06ac9bb_0
+   - h2==4.2.0=pyhd8ed1ab_0
+   - jsonpatch==1.33=pyhd8ed1ab_1
+   - libmamba==2.1.1=h430c389_0
+   - pip==25.1.1=pyh8b19718_0
+   - ruamel.yaml==0.18.10=py312h66e93f0_0
+   - tqdm==4.67.1=pyhd8ed1ab_1
+   - libmambapy==2.1.1=py312h07448e0_0
+   - mamba==2.1.1=had4a41a_0
+   - zstandard==0.23.0=py312h66e93f0_2
+   - conda-package-streaming==0.11.0=pyhd8ed1ab_1
+   - urllib3==2.4.0=pyhd8ed1ab_0
+   - requests==2.32.3=pyhd8ed1ab_1
+   - conda-package-handling==2.4.0=pyh7900ff3_2
+   - conda==25.3.0=py312h7900ff3_0
+   - conda-libmamba-solver==25.3.0=pyhd8ed1ab_0
+
+
+  Package                         Version  Build               Channel         Size
+─────────────────────────────────────────────────────────────────────────────────────
+  Install:
+─────────────────────────────────────────────────────────────────────────────────────
+
+  + _libgcc_mutex                     0.1  conda_forge         conda-forge         
+  + _openmp_mutex                     4.5  2_gnu               conda-forge         
+  + archspec                        0.2.5  pyhd8ed1ab_0        conda-forge         
+  + boltons                        24.0.0  pyhd8ed1ab_1        conda-forge         
+  + brotli-python                   1.1.0  py312h2ec8cdc_2     conda-forge         
+  + bzip2                           1.0.8  h4bc722e_7          conda-forge         
+  + c-ares                         1.34.5  hb9d3cd8_0          conda-forge         
+  + ca-certificates             2025.4.26  hbd8a1cb_0          conda-forge         
+  + certifi                     2025.4.26  pyhd8ed1ab_0        conda-forge         
+  + cffi                           1.17.1  py312h06ac9bb_0     conda-forge         
+  + charset-normalizer              3.4.2  pyhd8ed1ab_0        conda-forge         
+  + colorama                        0.4.6  pyhd8ed1ab_1        conda-forge         
+  + conda                          25.3.0  py312h7900ff3_0     conda-forge         
+  + conda-libmamba-solver          25.3.0  pyhd8ed1ab_0        conda-forge         
+  + conda-package-handling          2.4.0  pyh7900ff3_2        conda-forge         
+  + conda-package-streaming        0.11.0  pyhd8ed1ab_1        conda-forge         
+  + cpp-expected                    1.1.0  hff21bea_1          conda-forge         
+  + distro                          1.9.0  pyhd8ed1ab_1        conda-forge         
+  + fmt                            11.1.4  h07f6e7f_1          conda-forge         
+  + frozendict                      2.4.6  py312h66e93f0_0     conda-forge         
+  + h2                              4.2.0  pyhd8ed1ab_0        conda-forge         
+  + hpack                           4.1.0  pyhd8ed1ab_0        conda-forge         
+  + hyperframe                      6.1.0  pyhd8ed1ab_0        conda-forge         
+  + icu                              75.1  he02047a_0          conda-forge         
+  + idna                             3.10  pyhd8ed1ab_1        conda-forge         
+  + jsonpatch                        1.33  pyhd8ed1ab_1        conda-forge         
+  + jsonpointer                     3.0.0  py312h7900ff3_1     conda-forge         
+  + keyutils                        1.6.1  h166bdaf_0          conda-forge         
+  + krb5                           1.21.3  h659f571_0          conda-forge         
+  + ld_impl_linux-64                 2.43  h712a8e2_4          conda-forge         
+  + libarchive                      3.7.7  h75ea233_4          conda-forge         
+  + libcurl                        8.13.0  h332b0f4_0          conda-forge         
+  + libedit                  3.1.20250104  pl5321h7949ede_0    conda-forge         
+  + libev                            4.33  hd590300_2          conda-forge         
+  + libexpat                        2.7.0  h5888daf_0          conda-forge         
+  + libffi                          3.4.6  h2dba641_1          conda-forge         
+  + libgcc                         15.1.0  h767d61c_2          conda-forge         
+  + libgcc-ng                      15.1.0  h69a702a_2          conda-forge         
+  + libgomp                        15.1.0  h767d61c_2          conda-forge         
+  + libiconv                         1.18  h4ce23a2_1          conda-forge         
+  + liblzma                         5.8.1  hb9d3cd8_1          conda-forge         
+  + libmamba                        2.1.1  h430c389_0          conda-forge         
+  + libmambapy                      2.1.1  py312h07448e0_0     conda-forge         
+  + libnghttp2                     1.64.0  h161d5f1_0          conda-forge         
+  + libnsl                          2.0.1  hd590300_0          conda-forge         
+  + libsolv                        0.7.32  h7955e40_2          conda-forge         
+  + libsqlite                      3.49.2  hee588c1_0          conda-forge         
+  + libssh2                        1.11.1  hcf80075_0          conda-forge         
+  + libstdcxx                      15.1.0  h8f9b012_2          conda-forge         
+  + libstdcxx-ng                   15.1.0  h4852527_2          conda-forge         
+  + libuuid                        2.38.1  h0b41bf4_0          conda-forge         
+  + libxcrypt                      4.4.36  hd590300_1          conda-forge         
+  + libxml2                        2.13.8  h4bc477f_0          conda-forge         
+  + libzlib                         1.3.1  hb9d3cd8_2          conda-forge         
+  + lz4-c                          1.10.0  h5888daf_1          conda-forge         
+  + lzo                              2.10  hd590300_1001       conda-forge         
+  + mamba                           2.1.1  had4a41a_0          conda-forge         
+  + menuinst                        2.2.0  py312h7900ff3_0     conda-forge         
+  + ncurses                           6.5  h2d0b736_3          conda-forge         
+  + nlohmann_json                  3.11.3  he02047a_1          conda-forge         
+  + openssl                         3.5.0  h7b32b05_1          conda-forge         
+  + packaging                        25.0  pyh29332c3_1        conda-forge         
+  + pip                            25.1.1  pyh8b19718_0        conda-forge         
+  + platformdirs                    4.3.8  pyhe01879c_0        conda-forge         
+  + pluggy                          1.5.0  pyhd8ed1ab_1        conda-forge         
+  + pybind11-abi                        4  hd8ed1ab_3          conda-forge         
+  + pycosat                         0.6.6  py312h66e93f0_2     conda-forge         
+  + pycparser                        2.22  pyh29332c3_1        conda-forge         
+  + pysocks                         1.7.1  pyha55dd90_7        conda-forge         
+  + python                        3.12.10  h9e4cc4f_0_cpython  conda-forge         
+  + python_abi                       3.12  7_cp312             conda-forge         
+  + readline                          8.2  h8c095d6_2          conda-forge         
+  + reproc                   14.2.5.post0  hb9d3cd8_0          conda-forge         
+  + reproc-cpp               14.2.5.post0  h5888daf_0          conda-forge         
+  + requests                       2.32.3  pyhd8ed1ab_1        conda-forge         
+  + ruamel.yaml                   0.18.10  py312h66e93f0_0     conda-forge         
+  + ruamel.yaml.clib                0.2.8  py312h66e93f0_1     conda-forge         
+  + setuptools                     80.1.0  pyhff2d567_0        conda-forge         
+  + simdjson                       3.12.3  h84d6215_0          conda-forge         
+  + tk                             8.6.13  noxft_h4845f30_101  conda-forge         
+  + tqdm                           4.67.1  pyhd8ed1ab_1        conda-forge         
+  + truststore                     0.10.1  pyh29332c3_0        conda-forge         
+  + tzdata                          2025b  h78e105d_0          conda-forge         
+  + urllib3                         2.4.0  pyhd8ed1ab_0        conda-forge         
+  + wheel                          0.45.1  pyhd8ed1ab_1        conda-forge         
+  + yaml-cpp                        0.8.0  h3f2d84a_0          conda-forge         
+  + zstandard                      0.23.0  py312h66e93f0_2     conda-forge         
+  + zstd                            1.5.7  hb8e6e7a_2          conda-forge         
+
+  Summary:
+
+  Install: 88 packages
+
+  Total download: 0 B
+
+─────────────────────────────────────────────────────────────────────────────────────
+
+
+
+Transaction starting
+Linking _libgcc_mutex-0.1-conda_forge
+Linking ca-certificates-2025.4.26-hbd8a1cb_0
+Linking ld_impl_linux-64-2.43-h712a8e2_4
+Linking libgomp-15.1.0-h767d61c_2
+Linking pybind11-abi-4-hd8ed1ab_3
+Linking python_abi-3.12-7_cp312
+Linking tzdata-2025b-h78e105d_0
+Linking _openmp_mutex-4.5-2_gnu
+Linking libgcc-15.1.0-h767d61c_2
+Linking c-ares-1.34.5-hb9d3cd8_0
+Linking libexpat-2.7.0-h5888daf_0
+Linking libffi-3.4.6-h2dba641_1
+Linking libgcc-ng-15.1.0-h69a702a_2
+Linking libiconv-1.18-h4ce23a2_1
+Linking liblzma-5.8.1-hb9d3cd8_1
+Linking libstdcxx-15.1.0-h8f9b012_2
+Linking libzlib-1.3.1-hb9d3cd8_2
+Linking ncurses-6.5-h2d0b736_3
+Linking openssl-3.5.0-h7b32b05_1
+Linking reproc-14.2.5.post0-hb9d3cd8_0
+Linking bzip2-1.0.8-h4bc722e_7
+Linking cpp-expected-1.1.0-hff21bea_1
+Linking fmt-11.1.4-h07f6e7f_1
+Linking keyutils-1.6.1-h166bdaf_0
+Linking libedit-3.1.20250104-pl5321h7949ede_0
+Linking libev-4.33-hd590300_2
+Linking libnsl-2.0.1-hd590300_0
+Linking libsolv-0.7.32-h7955e40_2
+Linking libsqlite-3.49.2-hee588c1_0
+Linking libssh2-1.11.1-hcf80075_0
+Linking libstdcxx-ng-15.1.0-h4852527_2
+Linking libuuid-2.38.1-h0b41bf4_0
+Linking libxcrypt-4.4.36-hd590300_1
+Linking lz4-c-1.10.0-h5888daf_1
+Linking lzo-2.10-hd590300_1001
+Linking readline-8.2-h8c095d6_2
+Linking reproc-cpp-14.2.5.post0-h5888daf_0
+Linking simdjson-3.12.3-h84d6215_0
+Linking tk-8.6.13-noxft_h4845f30_101
+Linking yaml-cpp-0.8.0-h3f2d84a_0
+Linking zstd-1.5.7-hb8e6e7a_2
+Linking icu-75.1-he02047a_0
+Linking krb5-1.21.3-h659f571_0
+Linking libnghttp2-1.64.0-h161d5f1_0
+Linking nlohmann_json-3.11.3-he02047a_1
+Linking python-3.12.10-h9e4cc4f_0_cpython
+Linking libcurl-8.13.0-h332b0f4_0
+Linking libxml2-2.13.8-h4bc477f_0
+Linking menuinst-2.2.0-py312h7900ff3_0
+Linking archspec-0.2.5-pyhd8ed1ab_0
+Linking boltons-24.0.0-pyhd8ed1ab_1
+Linking brotli-python-1.1.0-py312h2ec8cdc_2
+Linking certifi-2025.4.26-pyhd8ed1ab_0
+Linking charset-normalizer-3.4.2-pyhd8ed1ab_0
+Linking colorama-0.4.6-pyhd8ed1ab_1
+Linking distro-1.9.0-pyhd8ed1ab_1
+Linking frozendict-2.4.6-py312h66e93f0_0
+Linking hpack-4.1.0-pyhd8ed1ab_0
+Linking hyperframe-6.1.0-pyhd8ed1ab_0
+Linking idna-3.10-pyhd8ed1ab_1
+Linking jsonpointer-3.0.0-py312h7900ff3_1
+Linking libarchive-3.7.7-h75ea233_4
+Linking packaging-25.0-pyh29332c3_1
+Linking platformdirs-4.3.8-pyhe01879c_0
+Linking pluggy-1.5.0-pyhd8ed1ab_1
+Linking pycosat-0.6.6-py312h66e93f0_2
+Linking pycparser-2.22-pyh29332c3_1
+Linking pysocks-1.7.1-pyha55dd90_7
+Linking ruamel.yaml.clib-0.2.8-py312h66e93f0_1
+Linking setuptools-80.1.0-pyhff2d567_0
+Linking truststore-0.10.1-pyh29332c3_0
+Linking wheel-0.45.1-pyhd8ed1ab_1
+Linking cffi-1.17.1-py312h06ac9bb_0
+Linking h2-4.2.0-pyhd8ed1ab_0
+Linking jsonpatch-1.33-pyhd8ed1ab_1
+Linking libmamba-2.1.1-h430c389_0
+Linking pip-25.1.1-pyh8b19718_0
+Linking ruamel.yaml-0.18.10-py312h66e93f0_0
+Linking tqdm-4.67.1-pyhd8ed1ab_1
+Linking libmambapy-2.1.1-py312h07448e0_0
+Linking mamba-2.1.1-had4a41a_0
+Linking zstandard-0.23.0-py312h66e93f0_2
+Linking conda-package-streaming-0.11.0-pyhd8ed1ab_1
+Linking urllib3-2.4.0-pyhd8ed1ab_0
+Linking requests-2.32.3-pyhd8ed1ab_1
+Linking conda-package-handling-2.4.0-pyh7900ff3_2
+Linking conda-25.3.0-py312h7900ff3_0
+Linking conda-libmamba-solver-25.3.0-pyhd8ed1ab_0
+
+Transaction finished
+
+installation finished.
+Requirement already satisfied: pip in /home/jlewis/.local/lib/python3.10/site-packages (25.1.1)
+Collecting absl-py==1.4.0
+  Downloading absl_py-1.4.0-py3-none-any.whl.metadata (2.3 kB)
+Downloading absl_py-1.4.0-py3-none-any.whl (126 kB)
+Installing collected packages: absl-py
+  Attempting uninstall: absl-py
+    Found existing installation: absl-py 2.3.1
+    Uninstalling absl-py-2.3.1:
+      Successfully uninstalled absl-py-2.3.1
+Successfully installed absl-py-1.4.0
+Collecting cloudpickle==2.2.1
+  Downloading cloudpickle-2.2.1-py3-none-any.whl.metadata (6.9 kB)
+Downloading cloudpickle-2.2.1-py3-none-any.whl (25 kB)
+Installing collected packages: cloudpickle
+  Attempting uninstall: cloudpickle
+    Found existing installation: cloudpickle 3.1.1
+    Uninstalling cloudpickle-3.1.1:
+      Successfully uninstalled cloudpickle-3.1.1
+Successfully installed cloudpickle-2.2.1
+Collecting absl-py==2.3.1 (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 1))
+  Downloading absl_py-2.3.1-py3-none-any.whl.metadata (3.3 kB)
+Collecting cloudpickle==3.1.1 (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 2))
+  Downloading cloudpickle-3.1.1-py3-none-any.whl.metadata (7.1 kB)
+Requirement already satisfied: contourpy==1.3.2 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 3)) (1.3.2)
+Requirement already satisfied: cycler==0.12.1 in ./conda-env/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 4)) (0.12.1)
+Requirement already satisfied: docstring_parser==0.17.0 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 5)) (0.17.0)
+Requirement already satisfied: Farama-Notifications==0.0.4 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 6)) (0.0.4)
+Requirement already satisfied: filelock==3.13.1 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 7)) (3.13.1)
+Requirement already satisfied: fonttools==4.59.0 in ./conda-env/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 8)) (4.59.0)
+Requirement already satisfied: fsspec==2024.6.1 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 9)) (2024.6.1)
+Requirement already satisfied: grpcio==1.74.0 in ./conda-env/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 10)) (1.74.0)
+Requirement already satisfied: gymnasium==1.2.0 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 11)) (1.2.0)
+Requirement already satisfied: Jinja2==3.1.4 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 12)) (3.1.4)
+Requirement already satisfied: kiwisolver==1.4.8 in ./conda-env/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 13)) (1.4.8)
+Requirement already satisfied: Markdown==3.8.2 in ./conda-env/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 14)) (3.8.2)
+Requirement already satisfied: markdown-it-py==3.0.0 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 15)) (3.0.0)
+Requirement already satisfied: MarkupSafe==2.1.5 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 16)) (2.1.5)
+Requirement already satisfied: matplotlib==3.10.3 in ./conda-env/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 17)) (3.10.3)
+Requirement already satisfied: mdurl==0.1.2 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 18)) (0.1.2)
+Requirement already satisfied: mpmath==1.3.0 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 19)) (1.3.0)
+Requirement already satisfied: networkx==3.3 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 20)) (3.3)
+Requirement already satisfied: numpy==2.1.2 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 21)) (2.1.2)
+Requirement already satisfied: packaging==25.0 in ./conda-env/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 22)) (25.0)
+Requirement already satisfied: pandas==2.3.1 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 23)) (2.3.1)
+Requirement already satisfied: pettingzoo==1.25.0 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 24)) (1.25.0)
+Requirement already satisfied: pillow==11.0.0 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 25)) (11.0.0)
+Requirement already satisfied: protobuf==6.31.1 in ./conda-env/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 26)) (6.31.1)
+Requirement already satisfied: Pygments==2.19.2 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 27)) (2.19.2)
+Requirement already satisfied: pyparsing==3.2.3 in ./conda-env/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 28)) (3.2.3)
+Requirement already satisfied: python-dateutil==2.9.0.post0 in ./conda-env/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 29)) (2.9.0.post0)
+Requirement already satisfied: pytz==2025.2 in ./conda-env/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 30)) (2025.2)
+Requirement already satisfied: rich==14.1.0 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 31)) (14.1.0)
+Requirement already satisfied: shtab==1.7.2 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 32)) (1.7.2)
+Requirement already satisfied: six==1.17.0 in ./conda-env/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 33)) (1.17.0)
+Requirement already satisfied: sympy==1.13.3 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 34)) (1.13.3)
+Requirement already satisfied: tensorboard==2.20.0 in ./conda-env/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 35)) (2.20.0)
+Requirement already satisfied: tensorboard-data-server==0.7.2 in ./conda-env/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 36)) (0.7.2)
+Requirement already satisfied: torch==2.7.1 in ./conda-env/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 37)) (2.7.1)
+Requirement already satisfied: torchaudio==2.7.1 in ./conda-env/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 38)) (2.7.1)
+Requirement already satisfied: torchvision==0.22.1 in ./conda-env/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 39)) (0.22.1)
+Requirement already satisfied: tqdm==4.67.1 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 40)) (4.67.1)
+Requirement already satisfied: typeguard==4.4.4 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 41)) (4.4.4)
+Requirement already satisfied: typing_extensions==4.14.1 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 42)) (4.14.1)
+Requirement already satisfied: tyro==0.9.26 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 43)) (0.9.26)
+Requirement already satisfied: tzdata==2025.2 in /home/jlewis/.local/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 44)) (2025.2)
+Requirement already satisfied: Werkzeug==3.1.3 in ./conda-env/lib/python3.10/site-packages (from -r /home/jlewis/Project/JKLewis/requirements.txt (line 45)) (3.1.3)
+Requirement already satisfied: setuptools>=41.0.0 in /home/jlewis/.local/lib/python3.10/site-packages (from tensorboard==2.20.0->-r /home/jlewis/Project/JKLewis/requirements.txt (line 35)) (67.7.2)
+Requirement already satisfied: nvidia-cuda-nvrtc-cu12==12.6.77 in /home/jlewis/.local/lib/python3.10/site-packages (from torch==2.7.1->-r /home/jlewis/Project/JKLewis/requirements.txt (line 37)) (12.6.77)
+Requirement already satisfied: nvidia-cuda-runtime-cu12==12.6.77 in /home/jlewis/.local/lib/python3.10/site-packages (from torch==2.7.1->-r /home/jlewis/Project/JKLewis/requirements.txt (line 37)) (12.6.77)
+Requirement already satisfied: nvidia-cuda-cupti-cu12==12.6.80 in /home/jlewis/.local/lib/python3.10/site-packages (from torch==2.7.1->-r /home/jlewis/Project/JKLewis/requirements.txt (line 37)) (12.6.80)
+Requirement already satisfied: nvidia-cudnn-cu12==9.5.1.17 in /home/jlewis/.local/lib/python3.10/site-packages (from torch==2.7.1->-r /home/jlewis/Project/JKLewis/requirements.txt (line 37)) (9.5.1.17)
+Requirement already satisfied: nvidia-cublas-cu12==12.6.4.1 in /home/jlewis/.local/lib/python3.10/site-packages (from torch==2.7.1->-r /home/jlewis/Project/JKLewis/requirements.txt (line 37)) (12.6.4.1)
+Requirement already satisfied: nvidia-cufft-cu12==11.3.0.4 in /home/jlewis/.local/lib/python3.10/site-packages (from torch==2.7.1->-r /home/jlewis/Project/JKLewis/requirements.txt (line 37)) (11.3.0.4)
+Requirement already satisfied: nvidia-curand-cu12==10.3.7.77 in /home/jlewis/.local/lib/python3.10/site-packages (from torch==2.7.1->-r /home/jlewis/Project/JKLewis/requirements.txt (line 37)) (10.3.7.77)
+Requirement already satisfied: nvidia-cusolver-cu12==11.7.1.2 in /home/jlewis/.local/lib/python3.10/site-packages (from torch==2.7.1->-r /home/jlewis/Project/JKLewis/requirements.txt (line 37)) (11.7.1.2)
+Requirement already satisfied: nvidia-cusparse-cu12==12.5.4.2 in /home/jlewis/.local/lib/python3.10/site-packages (from torch==2.7.1->-r /home/jlewis/Project/JKLewis/requirements.txt (line 37)) (12.5.4.2)
+Requirement already satisfied: nvidia-cusparselt-cu12==0.6.3 in /home/jlewis/.local/lib/python3.10/site-packages (from torch==2.7.1->-r /home/jlewis/Project/JKLewis/requirements.txt (line 37)) (0.6.3)
+Requirement already satisfied: nvidia-nccl-cu12==2.26.2 in /home/jlewis/.local/lib/python3.10/site-packages (from torch==2.7.1->-r /home/jlewis/Project/JKLewis/requirements.txt (line 37)) (2.26.2)
+Requirement already satisfied: nvidia-nvtx-cu12==12.6.77 in /home/jlewis/.local/lib/python3.10/site-packages (from torch==2.7.1->-r /home/jlewis/Project/JKLewis/requirements.txt (line 37)) (12.6.77)
+Requirement already satisfied: nvidia-nvjitlink-cu12==12.6.85 in /home/jlewis/.local/lib/python3.10/site-packages (from torch==2.7.1->-r /home/jlewis/Project/JKLewis/requirements.txt (line 37)) (12.6.85)
+Requirement already satisfied: nvidia-cufile-cu12==1.11.1.6 in /home/jlewis/.local/lib/python3.10/site-packages (from torch==2.7.1->-r /home/jlewis/Project/JKLewis/requirements.txt (line 37)) (1.11.1.6)
+Requirement already satisfied: triton==3.3.1 in ./conda-env/lib/python3.10/site-packages (from torch==2.7.1->-r /home/jlewis/Project/JKLewis/requirements.txt (line 37)) (3.3.1)
+Downloading absl_py-2.3.1-py3-none-any.whl (135 kB)
+Downloading cloudpickle-3.1.1-py3-none-any.whl (20 kB)
+Installing collected packages: cloudpickle, absl-py
+  Attempting uninstall: cloudpickle
+    Found existing installation: cloudpickle 2.2.1
+    Uninstalling cloudpickle-2.2.1:
+      Successfully uninstalled cloudpickle-2.2.1
+  Attempting uninstall: absl-py
+    Found existing installation: absl-py 1.4.0
+    Uninstalling absl-py-1.4.0:
+      Successfully uninstalled absl-py-1.4.0
+
+Successfully installed absl-py-2.3.1 cloudpickle-3.1.1
+The length of the episode rewards is 5988
+The length of q_log is 149760
+The length of price_log is 143772
