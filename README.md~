@@ -1,0 +1,3 @@
+The following repository is a project completed for the Capstone course in the University of Central Florida's Business Analytics Master's program. The project concerns determining a pricing strategy for multi-user Space Launch Complexes in Cape Canaveral, Florida.
+
+Two price formats are tested through the use of reinforcement learning agents: a queuing-based priority auction where the order of launches is determined by rental-price bids.
